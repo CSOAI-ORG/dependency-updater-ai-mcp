@@ -3,7 +3,7 @@
 Check and update package dependencies for Python, Node.js, and Rust projects. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, re
 from datetime import datetime, timezone
